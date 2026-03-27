@@ -1,0 +1,431 @@
+#EXTM3U
+#EXTINF:-1,Rasi Tamil
+https://rasinetworks.in/live/rasitamilhd/index.mpd
+#EXTINF:-1,Rasi TV
+https://rasinetworks.in/live/rasitvhd/index.mpd
+#EXTINF:-1,Rasi Movies
+https://rasinetworks.in/live/rasimovieshd/index.mpd
+#EXTINF:-1,Rasi Hollywood
+https://rasinetworks.in/live/rasihollywoodhd/index.mpd
+#EXTINF:-1,Rasi Music
+https://rasinetworks.in/live/rasimusichd/index.mpd
+#EXTINF:-1,Rasi Comedy
+https://rasinetworks.in/live/rasicomedyhd/index.mpd
+#EXTINF:-1,Rasi Classic
+https://rasinetworks.in/live/rasiclassichd/index.mpd
+#EXTINF:-1,Rasi Cinema
+https://rasinetworks.in/live/rasicinemahd/index.mpd
+#EXTINF:-1,Rasi Cinemax
+https://rasinetworks.in/live/rasicinemaxhd/index.mpd
+#EXTINF:-1,Rasi Lifestyle
+https://rasinetworks.in/live/rasilifestylehd/index.mpd
+#EXTINF:-1,AJK TV
+http://ptu.ridsys.in/riptv/live/AJK_TV/index.m3u8
+#EXTINF:-1,AJK Movie
+http://ptu.ridsys.in/riptv/live/AJK_MOVIE_HD/index.m3u8
+#EXTINF:-1,Kumaran TV
+https://stream.rojatv.cloud/kumarantv/gobi/index.m3u8
+#EXTINF:-1,Kumari TV
+https://play.applelive.in/kumaritv/gvkumaritv.m3u8
+#EXTINF:-1,Max Movies
+https://live.maxtn.in/maxmovies/maxmovies/index.m3u8
+#EXTINF:-1,Tharun Movies
+https://streaming.livebox.co.in/tharunmovieshls/live.m3u8
+#EXTINF:-1,Vajram TV
+https://app.ashokadigital.net/app/68b001a0/index.m3u8
+#EXTINF:-1,Vajra TV
+https://app.ashokadigital.net/app/3b31be9f/index.m3u8
+#EXTINF:-1,Thirai TV
+https://live.apcloud.in/thiraitv/thiraitvhd/index.m3u8
+#EXTINF:-1,Roja Movies
+https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
+#EXTINF:-1,Jeyasubbu Movies
+https://view.rcserver.in/tmp_hls15/jeyasubbumovies/index.m3u8
+#EXTINF:-1,Analai Movies
+http://198.144.149.206:8080/ANALAI_MOVIE/index.m3u8?token=GTR
+#EXTINF:-1,Analai Express Cinema
+http://198.144.149.206:8080/MONTAMIL_CINEMA/index.m3u8?token=GTR
+#EXTINF:-1,Annai TV
+http://annaitv.phoenixcreations.online/annai/annaitv/index.m3u8
+#EXTINF:-1,7 Star TV
+https://app.ashokadigital.net/app/ed8bd4a7/index.m3u8
+#EXTINF:-1,7 Green 4K
+https://account33.livebox.co.in/7GREEN4Khls/live.m3u8
+#EXTINF:-1,Surya TV
+https://live.sscloud7.in/live/suryatv/index.mpd
+#EXTINF:-1,Roja TV
+https://live.rojatv.cloud/rojatv/rojatv/index.m3u8
+#EXTINF:-1,Namma Gobi TV
+https://stream.rojatv.cloud/nammagobi/tv/index.m3u8
+#EXTINF:-1,Voice TV
+https://stream.ashokadigital.net/voicetv/voicetvhd/index.m3u8
+#EXTINF:-1,Jayam TV
+https://ipcloud.live/jayamtv/jayamtvhd/index.m3u8
+#EXTINF:-1,Star Jeyam TV
+https://live.sscloud7.in/live/jeyamtv/index.m3u8
+#EXTINF:-1,Jeyam Plus
+https://stream.singamcloud.in/jeyamplus/jeyamplus/index.m3u8
+#EXTINF:-1,Jeyaam TV
+https://app.ashokadigital.net/app/67a779e9/index.m3u8
+#EXTINF:-1,KCTN TV
+http://ttv.7starcloud.com:1935/kctn/tv/playlist.m3u8
+#EXTINF:-1,VCTN TV
+http://ttv.7starcloud.com:1935/vctn/tv/playlist.m3u8
+#EXTINF:-1,Thirumagal TV
+http://ttv.7starcloud.com:1935/thirumagal/tv/playlist.m3u8
+#EXTINF:-1,Vaanavil TV
+http://ttv.7starcloud.com:1935/vaanavil/tv/playlist.m3u8
+#EXTINF:-1,PCN Channel
+https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8
+#EXTINF:-1,MK Six
+https://cdn-3.pishow.tv/live/1253/master.m3u8
+#EXTINF:-1,Akash TV
+https://account2.livebox.co.in/AkashTvhls/live.m3u8
+#EXTINF:-1,Leo TV
+https://ipcloud.live/leotv/leotvhd/index.m3u8
+#EXTINF:-1,Vedha TV
+https://skystream.in/live/vedha6528/index.m3u8
+#EXTINF:-1,Amman TV
+https://app.ashokadigital.net/app/78b1bc36/index.m3u8
+#EXTINF:-1,Oscar TV
+https://account21.livebox.co.in/oscartvhls/live.m3u8
+#EXTINF:-1,Jawahar TV
+http://jawahar.7starcloud.com:1935/jawahartv/streamingbox2/playlist.m3u8
+#EXTINF:-1,Prime TV
+https://live.applelive.in/primetv/primetv/index.m3u8
+#EXTINF:-1,Yet TV
+https://live.yettelevision.com:5443/LiveApp/streams/yettv.m3u8
+#EXTINF:-1,Maran TV
+https://server.sscloud7.in/marantv/marantv/index.m3u8
+#EXTINF:-1,MM TV
+http://103.78.164.62:8090/MMTVHD/index.m3u8
+#EXTINF:-1,V Tamizh
+https://app.ashokadigital.net/app/89c09acf/index.m3u8
+#EXTINF:-1,Aha TV
+https://rtmp.bmlive.net/bms/ahatv/index.m3u8
+#EXTINF:-1,MKP TV
+http://mkpcloud.publicvm.com:1935/mkptv/myStream/playlist.m3u8
+#EXTINF:-1,Sahara TV
+https://ipcloud.live/saharatv/saharatvhd/index.m3u8
+#EXTINF:-1,Suriyan TV
+https://stream.sscloud7.com/live/suriyantv/index.m3u8
+#EXTINF:-1,Time TV
+https://live.olidigital.in/timetv/timetv/index.m3u8
+#EXTINF:-1,Sakthi TV
+https://live.sscloud7.in/live/sakthitv/index.m3u8
+#EXTINF:-1,MN TV
+https://mntv.livebox.co.in/mntvhls/live.m3u8
+#EXTINF:-1,Success TV
+https://stream.onecloudlive.in/successtv/successtvhd/index.m3u8
+#EXTINF:-1,Riya TV
+https://play.applelive.in/riyatv/riyatv.m3u8
+#EXTINF:-1,Harin TV
+https://ipcloud.live/harintv/harintvhd/index.m3u8
+#EXTINF:-1,APS TV
+https://apstv-a1.tamilstream.in/apstv/apstv/index.mpd
+#EXTINF:-1,APS TV Gold
+https://apsgold-a1.tamilstream.in/apsgold/apsgold/index.m3u8
+#EXTINF:-1,SK TV
+https://stream.galaxyott.live/live/sktv/index.m3u8
+#EXTINF:-1,RJ Tamil
+https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8
+#EXTINF:-1,Durai TV
+https://ipcloud.live/duraitv/live/index.m3u8
+#EXTINF:-1,Durai Melodies
+https://stream.onecloudlive.in/duraitv/classic/index.m3u8
+#EXTINF:-1,Apple TV
+https://play.applelive.in/appletv/appletvklm.m3u8
+#EXTINF:-1,Selfie TV
+https://play.applelive.in/selfeetv/selfeetv.m3u8
+#EXTINF:-1,Vidiyal TV
+https://account11.livebox.co.in/vidyaltvhls/live.m3u8?psk=stream
+#EXTINF:-1,JRP TV
+https://ipcloud.live/jrptv/jrphd/index.m3u8
+#EXTINF:-1,Sky TV
+https://sscloud7.com/live/skytv/index.m3u8
+#EXTINF:-1,Udhayam TV
+https://view.rcserver.in/tmp_hls8/udhayamtv/index.m3u8
+#EXTINF:-1,QMax TV
+https://view.rcserver.in/tmp_hls22/qmaxtv/index.m3u8
+#EXTINF:-1,SMax TV
+http://play.applelive.in/smaxtv/smaxtv.m3u8
+#EXTINF:-1,Thendral TV
+https://sscloud7.com/live/thendraltv/index.m3u8
+#EXTINF:-1,Enthiran TV
+https://play.applelive.in/hls/enthirantv.m3u8
+#EXTINF:-1,MM Classic
+http://103.78.164.62:8090/MMCLASSIC/index.m3u8
+#EXTINF:-1,SSS TV
+http://103.78.164.62:8090/SSSHD/index.m3u8
+#EXTINF:-1,Q TV
+http://103.78.164.62:8090/QTVHD/index.m3u8
+#EXTINF:-1,Jai TV
+https://play.applelive.in/jaitv/jaitv.m3u8
+#EXTINF:-1,King TV
+https://ipcloud.live/kingtv/kingtv/index.mpd
+#EXTINF:-1,MDN TV
+https://account18.livebox.co.in/IMAGESEQUENCEhls/live.m3u8
+#EXTINF:-1,GSJK TV
+https://live.brightmeltech.in/gsjktv/gsjktv.m3u8
+#EXTINF:-1,Ramya TV
+https://live.brightmeltech.in/ramyatv/ramyatv.m3u8
+#EXTINF:-1,V TV
+https://play.applelive.in/vtv/vtv.m3u8
+#EXTINF:-1,G TV
+https://stream.onecloudlive.in/karnan/gtv/index.m3u8
+#EXTINF:-1,Eesan TV
+https://live.singamcloud.in/eesantv/eesantv/index.m3u8
+#EXTINF:-1,Hansitha TV
+https://hd.rojatv.cloud/hansitha/tv/index.m3u8
+#EXTINF:-1,Singam TV
+https://live.brightmeltech.in/singamtv/singamtv.m3u8
+#EXTINF:-1,Dolphin TV
+https://play.applelive.in/dolphintv/dolphintv.m3u8
+#EXTINF:-1,Appu TV
+http://198.144.149.206:8080/NOTV/IWORLDHD/index.m3u8?token=GTR
+#EXTINF:-1,Raagam TV
+https://stream.onecloudlive.in/raagamtv/raagamtvhd/index.m3u8
+#EXTINF:-1,Auro TV
+http://ptu.ridsys.in/riptv/live/AURO_HD/index.m3u8
+#EXTINF:-1,Ridsys TV
+http://ptu.ridsys.in/riptv/live/RIDSYS_HD/index.m3u8
+#EXTINF:-1,S Media TV
+http://ptu.ridsys.in/riptv/live/S_MEDIA/index.m3u8
+#EXTINF:-1,Ruhasha TV
+https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8
+#EXTINF:-1,Ezhil TV
+https://stream.onecloudlive.in/ezhiltv/ezhilhd/index.m3u8
+#EXTINF:-1,Anbu TV
+https://rtmp.bmlive.net/bms/anbutvhd/index.m3u8
+#EXTINF:-1,MM TV HD
+http://mmtv.phoenixcreations.online/mmtv/mm/index.mpd
+#EXTINF:-1,Anand Media TV
+https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
+#EXTINF:-1,Magna Vision TV
+https://j78dpa3edq5r-hls-live.5centscdn.com/abr/0864028584026e6ad9cdf922473177a4/playlist.m3u8
+#EXTINF:-1,Pulari TV
+https://royalstarindia.co.in/pularitv_hls/pularitv.m3u8
+#EXTINF:-1,Starnet TV
+https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8
+#EXTINF:-1,VCV TV
+https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8
+#EXTINF:-1,VBC
+https://5a1178b42cc03.streamlock.net/8200/8200/playlist.m3u8
+#EXTINF:-1,Vision TV
+http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8
+#EXTINF:-1,Kannur Vision
+https://stream.logichost.in/kannurvision/live/playlist.m3u8
+#EXTINF:-1,CCV
+https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
+#EXTINF:-1,C Malayalam
+https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
+#EXTINF:-1,Wayanad Vision
+https://cloudsavre.in.net/hls/stream.m3u8
+#EXTINF:-1,KCL TV
+https://kcltv.livebox.co.in/kclhls/live.m3u8
+#EXTINF:-1,ACP TV
+http://103.87.105.51:8080/acphd/acphd.m3u8?psk=123456
+#EXTINF:-1,ACP Classic TV
+http://103.87.105.51:8080/acpclassic/acpclassic.m3u8?psk=123456
+#EXTINF:-1,Pheonix TV
+http://phoenix.phoenixcreations.online/phoenix/phoenix/index.m3u8
+#EXTINF:-1,Sailam TV
+https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8
+#EXTINF:-1,Mullai TV
+https://ipcloud.live/mullaitv/mullaitv/index.m3u8
+#EXTINF:-1,Strawberry TV
+https://stream.onecloudlive.in/sachintv/strawberrytv/index.m3u8
+#EXTINF:-1,Minnal TV
+https://ipcloud.live/app/minnaltv/minnalhd/index.m3u8
+#EXTINF:-1,Akilam TV
+https://stream.onecloudlive.in/akilamtv/akilamtvhd/index.m3u8
+#EXTINF:-1,Queens TV
+https://notvstream.in/queens/queens/index.m3u8
+#EXTINF:-1,Aadhavan TV
+https://ipcloud.live/aadhavantv/aadhavanhd/index.m3u8
+#EXTINF:-1,Maruthi TV
+https://stream.onecloudlive.in/maruthitv/maruthitvhd/index.m3u8
+#EXTINF:-1,King TV HD
+https://rtmp.bmlive.net/kingtv/kingtv/stream.m3u8
+#EXTINF:-1,3 Star TV
+https://stream.onecloudlive.in/threestartv/threestarhd/index.mpd
+#EXTINF:-1,Spice TV
+https://stream.onecloudlive.in/spicetv/spicetv/index.mpd
+#EXTINF:-1,Mathi TV
+https://notvstream.in/mathitv/mathitv/index.m3u8
+#EXTINF:-1,King TV 24x7
+https://notvstream.in/kingtv/kingtv/index.m3u8
+#EXTINF:-1,Digital TV
+https://play.applelive.in/digitaltv/digitaltv.m3u8
+#EXTINF:-1,Malar TV
+https://sscloud7.com/live/malartv/index.m3u8
+#EXTINF:-1,Veera TV
+https://ipcloud.live/veeratv/veeratvhd/index.m3u8
+#EXTINF:-1,Eagle TV
+https://ipcloud.live/eaglemedia/eagletv/index.m3u8
+#EXTINF:-1,UTV
+https://notvstream.in/utv/utv/index.m3u8
+#EXTINF:-1,Thirumalai TV
+https://notvstream.in/thirumalaitv/thirumalaitv/index.m3u8
+#EXTINF:-1,Anandam TV
+https://notvstream.in/anandamtv/anandamtv/index.m3u8
+#EXTINF:-1,HITech TV
+https://notvstream.in/hitechtv/hitechtv/index.m3u8
+#EXTINF:-1,Orange TV
+https://notvstream.in/orangetv/orangetv/index.m3u8
+#EXTINF:-1,Boss TV
+https://play.applelive.in/vasantv/vasantv.m3u8
+#EXTINF:-1,Shalini TV
+https://stream.singamcloud.in/shalinitv/shalinitv/index.m3u8
+#EXTINF:-1,Nisha TV
+http://103.159.180.5:1935/live/nisha/live.m3u8
+#EXTINF:-1,Bright Simrose TV
+https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8
+#EXTINF:-1,SSCN TV
+https://stream.ashokadigital.net/sscn/sscn/index.m3u8
+#EXTINF:-1,Jeyan TV
+https://stream.onecloudlive.in/jeyantv/jeyantv/index.m3u8
+#EXTINF:-1,R TV
+https://stream.ashokadigital.net/rtv/rtv/index.m3u8
+#EXTINF:-1,Apple TV HD
+https://stream.iplive.xyz/mayatv/mayatv/index.m3u8
+#EXTINF:-1,Velan TV
+https://cloudstream4k.com/velantv/bsk/index.m3u8
+#EXTINF:-1,Bala TV
+https://ipcloud.live/jrptv/bala/index.m3u8
+#EXTINF:-1,Adhiyamam TV
+https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8
+#EXTINF:-1,Kavin TV
+http://198.144.149.206:8080/NOTV/KAVINTV/index.m3u8?token=GTR
+#EXTINF:-1,Tamil Star TV
+http://acv.7starcloud.com:1935/tamilstar/tv/playlist.m3u8
+#EXTINF:-1,Anandham TV
+https://app.ashokadigital.net/app/8fe44fd0/index.m3u8
+#EXTINF:-1,Abi TV
+https://mumt02.tangotv.in/ABITV/index.m3u8
+#EXTINF:-1,Anandam UTV
+https://mumt02.tangotv.in/UTVANANDAM/index.m3u8
+#EXTINF:-1,Erode Krishna TV
+http://krishnatv.7starcloud.com:1935/erodekrishnatv/livestream/playlist.m3u8
+#EXTINF:-1,Sri Krishna TV
+http://krishnatv.7starcloud.com:1935/live/livestream/playlist.m3u8
+#EXTINF:-1,KCN TV
+https://view.rcserver.in/tmp_hls12/kcntv/index.m3u8
+#EXTINF:-1,Tamilmagan TV
+http://120.138.14.16:8080/hls/tamilmagantv/index.m3u8
+#EXTINF:-1,K Channel TV
+https://live.brightmeltech.in/kchannel/kchannel.m3u8
+#EXTINF:-1,Aadhavan Tamil TV
+http://aadhavantamiltv.phoenixcreations.online/aadhavantamiltv/aadhavantamiltv/index.m3u8
+#EXTINF:-1,Jothibala TV
+http://jothibalatv.phoenixcreations.online/jothibalatv/jothibalatv/index.m3u8
+#EXTINF:-1,Thendral TV HD
+http://thendraltv.phoenixcreations.online/thendraltv/thendraltv/index.m3u8
+#EXTINF:-1,Thirumalai TV Madurai
+https://ipcloud.live/thirumalaitv/madurai/index.m3u8
+#EXTINF:-1,SS TV
+https://server.sscloud7.in/live/sshd/playlist.m3u8
+#EXTINF:-1,Jith TV
+https://sscloud7.com/live/jithtv/index.m3u8
+#EXTINF:-1,Boys TV
+https://rtmp.applelive.in/boystv/boystv/index.m3u8
+#EXTINF:-1,Maniway TV
+https://live.singamcloud.in/bsctv/bsctv/index.m3u8
+#EXTINF:-1,King Blue TV
+https://server.sscloud7.in/kingtv/kingtv/index.m3u8
+#EXTINF:-1,Devi TV
+https://server.sscloud7.in/live/devitv/index.m3u8
+#EXTINF:-1,Tamilnesan TV
+https://view.rcserver.in/tmp_hls14/tntv/index.m3u8
+#EXTINF:-1,Bharathi TV
+https://server.sscloud7.in/live/bharathitv/index.m3u8
+#EXTINF:-1,Vinayaga TV
+https://server.sscloud7.in/live/vinayagatv/index.m3u8
+#EXTINF:-1,Senthur TV
+http://senthurtv.phoenixcreations.online/senthurtv/senthurtv/playlist.m3u8
+#EXTINF:-1,CTN TV
+https://rtmp.bmlive.net/ctn/ctntn/stream.m3u8
+#EXTINF:-1,Irattaipaathai TV
+https://account31.livebox.co.in/IRATTAIPAATHAITVhls/live.m3u8
+#EXTINF:-1,MS Madhan TV
+http://madhantv.phoenixcreations.online/madhantv/madhantv/index.m3u8
+#EXTINF:-1,Velan TV HD
+http://velantv.phoenixcreations.online/velantv/velantv/index.m3u8
+#EXTINF:-1,Emperor TV
+https://rtmp.bmlive.net/bms/emperortv/stream.m3u8
+#EXTINF:-1,Jayam TV Namakkal
+https://rtmp.bmlive.net/bms/jayamtv/stream.m3u8
+#EXTINF:-1,BSC Old TV
+https://stream.onecloudlive.in/bschd/live/index.m3u8
+#EXTINF:-1,Shalini TV HD
+http://103.78.164.62:8090/SHALINITVHD/index.m3u8
+#EXTINF:-1,Raghul TV
+https://live1.sscloud7.in/live/raghultv/index.m3u8
+#EXTINF:-1,Bharathi TV HD
+https://stream.onecloudlive.in/karnan/bharathitv/index.m3u8
+#EXTINF:-1,Azhagi TV
+https://view.rcserver.in/tmp_hls17/azhagitv/index.m3u8
+#EXTINF:-1,Heartbeat TV
+https://rtmp.bmlive.net/bms/heartbeattv/stream.m3u8
+#EXTINF:-1,ATN Media TV
+https://play.applelive.in/atn/atn.m3u8
+#EXTINF:-1,SNR TV
+http://198.144.149.206:8080/NOTV/ASOSACHENNAI/index.m3u8?token=GTR
+#EXTINF:-1,Bama TV
+http://indiamatrix.in/bamahd/bamahd.m3u8
+#EXTINF:-1,Smartsri TV
+https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8
+#EXTINF:-1,J Jeyam TV
+https://stream.singamcloud.in/jjeyam/jjeyam/index.m3u8
+#EXTINF:-1,RV TV
+https://ipcloud.live/rvtv/rvtvhd/index.m3u8
+#EXTINF:-1,Solai TV
+https://ipcloud.live/solaitv/solaihd/index.m3u8
+#EXTINF:-1,Top TV
+https://stream.onecloudlive.in/toptv/toptvhd/index.m3u8
+#EXTINF:-1,Jay TV
+https://stream.onecloudlive.in/jaytv/jaytvhd/index.m3u8
+#EXTINF:-1,Params TV
+http://jhptv.7starcloud.com:1935/live/jhptv/playlist.m3u8
+#EXTINF:-1,Annai Tamil TV
+https://annainew.livebox.co.in/annaitamilhls/live.m3u8
+#EXTINF:-1,Amma TV
+https://annainew.livebox.co.in/ammatvhls/live.m3u8
+#EXTINF:-1,7Star TV HD
+https://annainew.livebox.co.in/7startvhls/livestream.m3u8
+#EXTINF:-1,Bhagavath TV
+https://web.applelive.in/bhagavathtv/bhagavathtv/index.m3u8
+#EXTINF:-1,Kanchi Media TV
+http://198.144.149.206:8080/NOTV/KANCHIMEDIA/index.m3u8?token=GTR
+#EXTINF:-1,Punnagaidesam TV
+http://punnagaidesamtv.phoenixcreations.online/punnagaidesamtv/punnagaidesamtv/playlist.m3u8
+#EXTINF:-1,Royal TV
+https://play.applelive.in/royaltv/royaltv.m3u8
+#EXTINF:-1,Naga TV
+http://nagatv.phoenixcreations.online/nagatv/nagatv/index.m3u8
+#EXTINF:-1,Subash TV
+http://subash.phoenixcreations.online/subash/subash/index.m3u8
+#EXTINF:-1,Kaka TV
+http://kakatv.phoenixcreations.online/kakatv/kaka/index.m3u8
+#EXTINF:-1,Jos TV
+http://jostv.phoenixcreations.online/jostv/jostv/index.m3u8
+#EXTINF:-1,Kanna TV
+http://kannatv.phoenixcreations.online/kannatv/kanna/index.m3u8
+#EXTINF:-1,Super TV
+http://122.165.249.163:8080/hls/supertv/index.m3u8
+#EXTINF:-1,Selva Tamil TV
+https://stream.sscloud7.in/live/selvatamiltv/index.mpd
+#EXTINF:-1,Latha Smile TV
+http://ptu.ridsys.in/riptv/live/LATHA_SMILE_HD/index.m3u8
+#EXTINF:-1,Anjai TV
+https://web.applelive.in/stream/anjaitv/index.m3u8
+#EXTINF:-1,Anisa TV
+https://web.applelive.in/anisatv/anisatv/index.m3u8
+#EXTINF:-1,Crayonz TV
+https://rtmp.bmlive.net/stream/crayonz/index.m3u8
+#EXTINF:-1,Koodal TV
+https://web.applelive.in/koodaltv/koodaltv/index.m3u8
+#EXTINF:-1,OM TV
+http://omtv.7starcloud.com:1935/omtv/live/live.m3u8
+#EXTINF:-1,Arasu TV
+https://ipcloud.live/ctn/arasu/index.m3u8
